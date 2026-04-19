@@ -4,7 +4,7 @@ import time
 import pandas as pd
 
 
-YOUTUBE_API_KEY = "Your youtube API key"
+YOUTUBE_API_KEY = "AIzaSyD8gsOr6hN9gWu-gaZYzhQhkx2xd8qNel0"
 KEYWORDS = [
     "AI anxiety",
     "AI governance",
